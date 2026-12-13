@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**PatilSamiksha9028/PatilSamiksha9028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Samiksha Patil! 👋
 
-Here are some ideas to get you started:
+### Aspiring Software Developer | Java Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Third Year B.Tech IT Student at RIT
+
+💻 Passionate about building real-world applications.
+
+🌱 Currently learning Java, Spring Boot, React and AI.
+
+### 🛠️ Technical Skills
+
+- **Languages:** Java, JavaScript, Python
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Java, Spring Boot, Node.js
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+- Library Management Website
+- PrepPulse AI Interview Preparation Platform
+- Java Chat Application
+- Online Reservation System
+- Autism Spectrum Disorder Detection using MRI
+
+### 🌐 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/samiksha-patil-9335a7293/
+- GitHub: https://github.com/PatilSamiksha9028
+
+### 💡 Currently Working On
+Improving my Full Stack Development and AI skills.
